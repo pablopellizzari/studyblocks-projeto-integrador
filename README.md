@@ -58,15 +58,3 @@ O `StudyEngine` concentra as regras aplicadas pela janela e pela API. O reposit�
 | `npm run build` | Compilação de produção da interface |
 | `npm run test:desktop` | CRUD na janela do Electron, com um perfil de teste isolado e após o build |
 
-## Relação com o modelo de negócio original
-
-O [PDF original de Modelo de Negócio e Arquitetura](docs/Modelo-de-Negocio-e-Arquitetura.pdf) foi preservado. A edição final mantém o público e a proposta do MVP: estudantes podem organizar o tempo por matéria, iniciar e pausar sessões, registrar intervalos opcionais, editar anotações e consultar o histórico em um computador Windows, sem cadastro.
-
-| Previsão original | Implementação entregue |
-| --- | --- |
-| Interface em JavaFX e aplicação Java | Interface React no Electron e regras de negócio em JavaScript |
-| SQLite com entidades relacionais ilustradas no diagrama | SQLite armazena o estado principal como JSON. A aplicação valida vínculos entre matérias, sessões e intervalos. |
-| Uso local e sem servidor para as funções iniciais | O painel funciona com o SQLite local. A API HTTP é opcional e serve à avaliação pelo Swagger. |
-| Sessão com duração padrão e intervalo opcional | Os padrões continuam em 50 minutos de estudo e 10 de descanso. As pausas ficam fora da duração efetiva. O aviso da meta mantém a contagem até o encerramento manual. |
-
-Os widgets, o planejamento e a coleção de pets foram acrescentados depois do MVP. O PDF registra o planejamento original e esta seção descreve a arquitetura executada na entrega.
