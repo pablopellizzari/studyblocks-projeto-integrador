@@ -1,0 +1,85 @@
+{
+  "id": "nilo",
+  "file": "src/assets/pet/companions/nilo-atlas.png",
+  "sourceWidth": 1247,
+  "sourceHeight": 1261,
+  "frames": [
+    {
+      "x": 122,
+      "y": 12,
+      "width": 197,
+      "height": 360,
+      "anchorX": 221.71,
+      "count": 40300
+    },
+    {
+      "x": 523,
+      "y": 12,
+      "width": 197,
+      "height": 360,
+      "anchorX": 623.01,
+      "count": 40350
+    },
+    {
+      "x": 923,
+      "y": 12,
+      "width": 198,
+      "height": 360,
+      "anchorX": 1023.63,
+      "count": 40453
+    },
+    {
+      "x": 122,
+      "y": 427,
+      "width": 198,
+      "height": 361,
+      "anchorX": 222.27,
+      "count": 40625
+    },
+    {
+      "x": 523,
+      "y": 427,
+      "width": 197,
+      "height": 361,
+      "anchorX": 623.12,
+      "count": 38480
+    },
+    {
+      "x": 924,
+      "y": 427,
+      "width": 197,
+      "height": 361,
+      "anchorX": 1023.89,
+      "count": 41038
+    },
+    {
+      "x": 122,
+      "y": 844,
+      "width": 198,
+      "height": 362,
+      "anchorX": 222.37,
+      "count": 39751
+    },
+    {
+      "x": 523,
+      "y": 843,
+      "width": 197,
+      "height": 363,
+      "anchorX": 623.38,
+      "count": 40350
+    },
+    {
+      "x": 924,
+      "y": 844,
+      "width": 197,
+      "height": 362,
+      "anchorX": 1023.92,
+      "count": 40297
+    }
+  ],
+  "sha256": "ae259e551bb2b69226c2391c28e91e58d15850fc0a5915e9ddca408cffb8bdd1",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

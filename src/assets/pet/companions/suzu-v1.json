@@ -1,0 +1,85 @@
+{
+  "id": "suzu-v1",
+  "file": "src/assets/pet/companions/suzu-v1-atlas.png",
+  "sourceWidth": 1086,
+  "sourceHeight": 1448,
+  "frames": [
+    {
+      "x": 66,
+      "y": 9,
+      "width": 266,
+      "height": 430,
+      "anchorX": 199.42,
+      "count": 65270
+    },
+    {
+      "x": 398,
+      "y": 9,
+      "width": 265,
+      "height": 430,
+      "anchorX": 531.49,
+      "count": 65359
+    },
+    {
+      "x": 734,
+      "y": 9,
+      "width": 263,
+      "height": 430,
+      "anchorX": 869.12,
+      "count": 63088
+    },
+    {
+      "x": 57,
+      "y": 493,
+      "width": 274,
+      "height": 429,
+      "anchorX": 196.83,
+      "count": 66446
+    },
+    {
+      "x": 401,
+      "y": 492,
+      "width": 268,
+      "height": 430,
+      "anchorX": 536.95,
+      "count": 63704
+    },
+    {
+      "x": 741,
+      "y": 493,
+      "width": 273,
+      "height": 429,
+      "anchorX": 879.67,
+      "count": 66670
+    },
+    {
+      "x": 58,
+      "y": 975,
+      "width": 275,
+      "height": 436,
+      "anchorX": 196.23,
+      "count": 65988
+    },
+    {
+      "x": 404,
+      "y": 977,
+      "width": 269,
+      "height": 435,
+      "anchorX": 540.26,
+      "count": 66799
+    },
+    {
+      "x": 743,
+      "y": 977,
+      "width": 268,
+      "height": 435,
+      "anchorX": 878.46,
+      "count": 66982
+    }
+  ],
+  "sha256": "0e9da602ede9e589ed4098727b802d43ca1d1eb8a1b953760eab968e3ba9f828",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

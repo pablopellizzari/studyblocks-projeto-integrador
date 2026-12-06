@@ -1,0 +1,127 @@
+{
+  "model": "B",
+  "width": 256,
+  "height": 320,
+  "baseline": 310,
+  "characterHeight": 292,
+  "sourceWidth": 971,
+  "sourceHeight": 1619,
+  "sourceSha256": "2bdadfe2b3c0eea93c5197d0f52c723447f7f4cc6ed11c1d5ed4036f56dde259",
+  "frames": {
+    "idle": [
+      {
+        "x": 83,
+        "y": 16,
+        "width": 236,
+        "height": 305,
+        "anchorX": 196.87
+      },
+      {
+        "x": 367,
+        "y": 16,
+        "width": 238,
+        "height": 306,
+        "anchorX": 478.18
+      },
+      {
+        "x": 655,
+        "y": 16,
+        "width": 237,
+        "height": 306,
+        "anchorX": 763.74
+      }
+    ],
+    "starting": [
+      {
+        "x": 82,
+        "y": 324,
+        "width": 239,
+        "height": 303,
+        "anchorX": 193.4
+      },
+      {
+        "x": 370,
+        "y": 325,
+        "width": 235,
+        "height": 302,
+        "anchorX": 481.72
+      },
+      {
+        "x": 660,
+        "y": 324,
+        "width": 239,
+        "height": 303,
+        "anchorX": 770.0
+      }
+    ],
+    "focus": [
+      {
+        "x": 82,
+        "y": 633,
+        "width": 240,
+        "height": 307,
+        "anchorX": 194.29
+      },
+      {
+        "x": 370,
+        "y": 632,
+        "width": 240,
+        "height": 308,
+        "anchorX": 481.14
+      },
+      {
+        "x": 659,
+        "y": 632,
+        "width": 238,
+        "height": 308,
+        "anchorX": 770.84
+      }
+    ],
+    "paused": [
+      {
+        "x": 82,
+        "y": 943,
+        "width": 234,
+        "height": 308,
+        "anchorX": 193.8
+      },
+      {
+        "x": 363,
+        "y": 947,
+        "width": 250,
+        "height": 304,
+        "anchorX": 488.11
+      },
+      {
+        "x": 660,
+        "y": 944,
+        "width": 239,
+        "height": 307,
+        "anchorX": 772.96
+      }
+    ],
+    "celebrate": [
+      {
+        "x": 70,
+        "y": 1256,
+        "width": 249,
+        "height": 326,
+        "anchorX": 199.68
+      },
+      {
+        "x": 368,
+        "y": 1254,
+        "width": 244,
+        "height": 328,
+        "anchorX": 479.86
+      },
+      {
+        "x": 653,
+        "y": 1254,
+        "width": 250,
+        "height": 328,
+        "anchorX": 773.31
+      }
+    ]
+  }
+}

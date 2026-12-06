@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>br.com.studyblocks</groupId>
+  <artifactId>studyblocks-integrador</artifactId>
+  <version>1.0.0</version>
+  <name>Studyblocks Integrador</name>
+  <packaging>pom</packaging>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <swagger.version>5.35.1</swagger.version>
+    <npm.executable>npm</npm.executable>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.webjars</groupId>
+      <artifactId>swagger-ui</artifactId>
+      <version>${swagger.version}</version>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.1.0</version>
+        <executions>
+          <execution>
+            <id>instalar-dependencias-node</id>
+            <phase>generate-resources</phase>
+            <goals><goal>exec</goal></goals>
+            <configuration>
+              <executable>${npm.executable}</executable>
+              <arguments><argument>ci</argument></arguments>
+            </configuration>
+          </execution>
+          <execution>
+            <id>verificar-swagger</id>
+            <phase>process-resources</phase>
+            <goals><goal>exec</goal></goals>
+            <configuration>
+              <executable>node</executable>
+              <arguments>
+                <argument>scripts/verify-swagger.mjs</argument>
+                <classpath/>
+                <argument>${java.home}</argument>
+                <argument>${swagger.version}</argument>
+              </arguments>
+            </configuration>
+          </execution>
+          <execution>
+            <id>testar-aplicacao</id>
+            <phase>test</phase>
+            <goals><goal>exec</goal></goals>
+            <configuration>
+              <executable>${npm.executable}</executable>
+              <arguments><argument>test</argument></arguments>
+            </configuration>
+          </execution>
+          <execution>
+            <id>compilar-interface</id>
+            <phase>package</phase>
+            <goals><goal>exec</goal></goals>
+            <configuration>
+              <executable>${npm.executable}</executable>
+              <arguments><argument>run</argument><argument>build</argument></arguments>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+
+  <profiles>
+    <profile>
+      <id>windows</id>
+      <activation><os><family>Windows</family></os></activation>
+      <properties><npm.executable>npm.cmd</npm.executable></properties>
+    </profile>
+  </profiles>
+</project>

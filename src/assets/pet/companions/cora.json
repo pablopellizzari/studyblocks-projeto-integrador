@@ -1,0 +1,85 @@
+{
+  "id": "cora",
+  "file": "src/assets/pet/companions/cora-atlas.png",
+  "sourceWidth": 1263,
+  "sourceHeight": 1246,
+  "frames": [
+    {
+      "x": 127,
+      "y": 15,
+      "width": 192,
+      "height": 335,
+      "anchorX": 225.99,
+      "count": 36871
+    },
+    {
+      "x": 521,
+      "y": 15,
+      "width": 193,
+      "height": 335,
+      "anchorX": 620.73,
+      "count": 36907
+    },
+    {
+      "x": 916,
+      "y": 15,
+      "width": 193,
+      "height": 335,
+      "anchorX": 1015.66,
+      "count": 36803
+    },
+    {
+      "x": 126,
+      "y": 427,
+      "width": 193,
+      "height": 335,
+      "anchorX": 225.99,
+      "count": 37061
+    },
+    {
+      "x": 521,
+      "y": 427,
+      "width": 193,
+      "height": 335,
+      "anchorX": 620.71,
+      "count": 35151
+    },
+    {
+      "x": 916,
+      "y": 427,
+      "width": 193,
+      "height": 335,
+      "anchorX": 1015.64,
+      "count": 37279
+    },
+    {
+      "x": 126,
+      "y": 840,
+      "width": 193,
+      "height": 337,
+      "anchorX": 225.78,
+      "count": 36459
+    },
+    {
+      "x": 522,
+      "y": 840,
+      "width": 192,
+      "height": 337,
+      "anchorX": 620.51,
+      "count": 36939
+    },
+    {
+      "x": 916,
+      "y": 841,
+      "width": 193,
+      "height": 336,
+      "anchorX": 1015.31,
+      "count": 36975
+    }
+  ],
+  "sha256": "2bdc0734864e8bc7558dc23b7033df6980b1d77cf01cfb2040ab30f0e7e812d1",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

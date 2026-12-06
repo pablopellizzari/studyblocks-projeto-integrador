@@ -1,0 +1,8 @@
+node_modules/
+target/
+dist/
+release/
+test-results/
+*.log
+*.sqlite*
+.studyblocks-test/

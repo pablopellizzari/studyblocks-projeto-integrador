@@ -1,0 +1,85 @@
+{
+  "id": "lia",
+  "file": "src/assets/pet/companions/lia-atlas.png",
+  "sourceWidth": 1293,
+  "sourceHeight": 1217,
+  "frames": [
+    {
+      "x": 125,
+      "y": 21,
+      "width": 209,
+      "height": 330,
+      "anchorX": 228.76,
+      "count": 38788
+    },
+    {
+      "x": 543,
+      "y": 21,
+      "width": 207,
+      "height": 330,
+      "anchorX": 645.95,
+      "count": 38504
+    },
+    {
+      "x": 959,
+      "y": 21,
+      "width": 206,
+      "height": 330,
+      "anchorX": 1061.6,
+      "count": 38418
+    },
+    {
+      "x": 125,
+      "y": 416,
+      "width": 209,
+      "height": 331,
+      "anchorX": 227.91,
+      "count": 38870
+    },
+    {
+      "x": 542,
+      "y": 416,
+      "width": 209,
+      "height": 331,
+      "anchorX": 645.95,
+      "count": 37322
+    },
+    {
+      "x": 959,
+      "y": 416,
+      "width": 210,
+      "height": 331,
+      "anchorX": 1063.21,
+      "count": 39378
+    },
+    {
+      "x": 126,
+      "y": 812,
+      "width": 208,
+      "height": 331,
+      "anchorX": 229.31,
+      "count": 38447
+    },
+    {
+      "x": 545,
+      "y": 812,
+      "width": 206,
+      "height": 331,
+      "anchorX": 647.09,
+      "count": 38755
+    },
+    {
+      "x": 961,
+      "y": 812,
+      "width": 208,
+      "height": 331,
+      "anchorX": 1064.17,
+      "count": 38728
+    }
+  ],
+  "sha256": "8f7b2e331c9786870a73fcac5dd67833624f03720cd9432018298ae66cea6415",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

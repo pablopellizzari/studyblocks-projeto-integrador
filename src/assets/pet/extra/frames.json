@@ -1,0 +1,44 @@
+{
+  "eat": {
+    "x": 73,
+    "y": 67,
+    "width": 987,
+    "height": 1274,
+    "anchorX": 552.3
+  },
+  "folded": {
+    "x": 96,
+    "y": 57,
+    "width": 976,
+    "height": 1250,
+    "anchorX": 558.36
+  },
+  "idea": {
+    "x": 82,
+    "y": 66,
+    "width": 980,
+    "height": 1243,
+    "anchorX": 557.72
+  },
+  "scientist": {
+    "x": 76,
+    "y": 70,
+    "width": 976,
+    "height": 1277,
+    "anchorX": 551.74
+  },
+  "eat-short": {
+    "x": 73,
+    "y": 67,
+    "width": 987,
+    "height": 1274,
+    "anchorX": 552.3
+  },
+  "eat-chew": {
+    "x": 73,
+    "y": 67,
+    "width": 987,
+    "height": 1274,
+    "anchorX": 552.3
+  }
+}

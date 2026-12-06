@@ -1,0 +1,10 @@
+.collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.collection-item{overflow:hidden;display:flex;flex-direction:column}
+.collection-item.item-equipped{border-color:var(--accent)}
+.collection-art{height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 70%,var(--accent-soft),transparent 75%);overflow:hidden;padding:18px}
+.collection-pet-art{height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated}
+.collection-art>.pixel-pet{width:134px}
+.collection-item-copy{padding:17px;display:flex;flex:1;flex-direction:column;gap:12px}
+.collection-item-copy h2{font-size:17px;line-height:1.4}
+.collection-item-copy>.button{width:100%;margin-top:auto}
+@media(max-width:980px){.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

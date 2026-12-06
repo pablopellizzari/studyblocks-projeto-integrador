@@ -1,0 +1,85 @@
+{
+  "id": "teo",
+  "file": "src/assets/pet/companions/teo-atlas.png",
+  "sourceWidth": 1221,
+  "sourceHeight": 1289,
+  "frames": [
+    {
+      "x": 125,
+      "y": 10,
+      "width": 194,
+      "height": 362,
+      "anchorX": 221.97,
+      "count": 39721
+    },
+    {
+      "x": 511,
+      "y": 10,
+      "width": 193,
+      "height": 362,
+      "anchorX": 607.59,
+      "count": 39454
+    },
+    {
+      "x": 893,
+      "y": 10,
+      "width": 192,
+      "height": 362,
+      "anchorX": 990.11,
+      "count": 39538
+    },
+    {
+      "x": 125,
+      "y": 440,
+      "width": 194,
+      "height": 361,
+      "anchorX": 222.3,
+      "count": 40443
+    },
+    {
+      "x": 510,
+      "y": 440,
+      "width": 192,
+      "height": 361,
+      "anchorX": 606.49,
+      "count": 37597
+    },
+    {
+      "x": 893,
+      "y": 441,
+      "width": 193,
+      "height": 360,
+      "anchorX": 990.6,
+      "count": 40002
+    },
+    {
+      "x": 125,
+      "y": 871,
+      "width": 194,
+      "height": 360,
+      "anchorX": 222.12,
+      "count": 38973
+    },
+    {
+      "x": 510,
+      "y": 870,
+      "width": 194,
+      "height": 361,
+      "anchorX": 607.41,
+      "count": 39630
+    },
+    {
+      "x": 893,
+      "y": 870,
+      "width": 193,
+      "height": 361,
+      "anchorX": 990.09,
+      "count": 39421
+    }
+  ],
+  "sha256": "1eef9b16a3ae5078868ab0c11bcc2060340e370706c6bd0ee5c7c0fb48d45c7c",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

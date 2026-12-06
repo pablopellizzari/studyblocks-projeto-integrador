@@ -1,0 +1,12 @@
+.countdown{width:100%;padding:22px 0 18px;text-align:left}
+.countdown-caption{color:var(--accent);font-size:13px;letter-spacing:.3px;margin-bottom:8px}
+.countdown-track{height:18px;background:var(--input);border:1px solid var(--border);border-radius:6px;overflow:hidden;padding:3px}
+.countdown-fill{height:100%;border-radius:2px;background:var(--accent);box-shadow:0 0 12px var(--accent-soft);transition:width .4s linear}
+.countdown.is-paused .countdown-caption{color:var(--muted)}
+.countdown.is-paused .countdown-fill{opacity:.6}
+.countdown.is-reached .countdown-track{border-color:var(--accent)}
+.countdown-compact{padding:0}
+.pet-bubble .countdown-compact{padding:2px 0 0}
+.pet-bubble .countdown-caption{display:none}
+.pet-bubble .countdown-track{margin:7px 0 6px}
+@media(prefers-reduced-motion:reduce){.countdown-fill{transition:none}}

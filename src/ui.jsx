@@ -1,0 +1,8 @@
+import React, { useEffect, useRef, useId } from 'react';
+import { X, Plus } from 'lucide-react';
+export function IconButton({ icon: Icon, label, ...props }) { return <button className="icon-button" title={label} aria-label={label} {...props}><Icon size={16}/></button>; }
+export function Empty({ icon: Icon, title, children, action, onAction }) { return <div className="empty"><span className="empty-icon"><Icon size={25}/></span><h3>{title}</h3><p>{children}</p>{action ? <button className="button primary" onClick={onAction}><Plus size={16}/>{action}</button> : null}</div>; }
+export function Modal({ title, children, onClose }) { const ref = useRef(null); useEffect(() => { const d = ref.current; d.showModal(); return () => d.close(); }, []); return <dialog ref={ref} className="modal" onCancel={onClose} onClick={e => { if (e.target === ref.current)
+    onClose(); }}><div className="modal-heading"><h2>{title}</h2><IconButton icon={X} label="Fechar janela" onClick={onClose}/></div>{children}</dialog>; }
+export function Field({ label, children, hint }) { const id = useId(); const control = React.isValidElement(children) && ['input', 'select', 'textarea'].includes(children.type); return <div className="field">{control ? <label htmlFor={id}>{label}</label> : <span>{label}</span>}{control ? React.cloneElement(children, { id, 'aria-describedby': hint ? `${id}-hint` : undefined }) : children}{hint ? <small id={`${id}-hint`}>{hint}</small> : null}</div>; }
+export function Progress({ value, color, label }) { return <div className="progress" role="progressbar" aria-label={label} aria-valuenow={Math.round(Math.min(100, value))} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${Math.min(100, Math.max(0, value))}%`, background: color }}/></div>; }

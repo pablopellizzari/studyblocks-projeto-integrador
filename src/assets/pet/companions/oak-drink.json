@@ -1,0 +1,29 @@
+{
+  "id": "oak-drink",
+  "file": "src/assets/pet/companions/oak-drink-atlas.png",
+  "sourceWidth": 1774,
+  "sourceHeight": 887,
+  "frames": [
+    {
+      "x": 207,
+      "y": 27,
+      "width": 547,
+      "height": 842,
+      "anchorX": 480.06,
+      "count": 284988
+    },
+    {
+      "x": 1057,
+      "y": 27,
+      "width": 547,
+      "height": 842,
+      "anchorX": 1329.8,
+      "count": 281237
+    }
+  ],
+  "sha256": "2af9998d6dc09003a0a922c3277aea512b92059b832d292a5587b4edb9d24057",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

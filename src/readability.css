@@ -1,0 +1,54 @@
+body{font-size:14px}
+.theme-dark{--faint:#9298a6}
+.theme-light{--muted:#686470;--faint:#706c79}
+h2{font-size:17px}
+h3{font-size:16px}
+.nav-item,.sidebar-subjects button,.button,.filter-tabs>button{font-size:14px}
+.eyebrow,.sidebar-subheading,.history-list th{letter-spacing:.7px}
+.timer-tabs{flex-wrap:wrap}
+.timer-progress{column-gap:12px;row-gap:6px;flex-wrap:wrap}
+.timer-progress .progress{flex-basis:100%}
+.companion-panel h2,.lower-grid h2{font-size:16px}
+.stat-card b{white-space:normal}
+.stat-card b small{display:block;margin:4px 0 0;line-height:1.4}
+.quick-note textarea,.note-card>p{font-size:15px;line-height:1.65}
+.daily-quote blockquote{font-size:14px;line-height:1.65}
+.field input,.field select,.field textarea{font-size:14px}
+.field>small,.field-description{line-height:1.6}
+.chart-column>span{height:auto;min-height:17px}
+.chart-column{min-width:0}
+.chart-column>label{min-height:18px;white-space:nowrap}
+.bar-chart.chart-dense{gap:4px}
+.chart-dense .chart-column>div{width:min(100%,18px)}
+.history-list td,.history-list th{line-height:1.45}
+.settings-save-bar{gap:16px}
+.settings-save-bar>span{line-height:1.45}
+.mini-header{height:38px}
+.mini-header>span{letter-spacing:1px}
+.compact-actions .button{font-size:13px;min-height:34px;padding:7px 10px}
+.compact-actions>.icon-button{height:34px;width:29px}
+.pet-widget .pet-bubble{padding:4px 10px}
+.pet-widget .pet-bubble>.pet-bubble-subject+b{font-size:26px;line-height:28px}
+.pet-widget .pet-bubble small{font-size:13px;line-height:18px}
+.pet-widget .pet-bubble .countdown-track{margin:7px 0}
+.pet-drag-zone.pet-interaction-zone{left:calc(50% - 58px);right:auto;width:116px}
+.pet-widget .toast{font-size:13px;width:calc(100% - 16px);line-height:1.45}
+.mini-widget .toast{font-size:13px}
+.section-toolbar{justify-content:flex-end;flex-wrap:wrap}
+.companion-panel{display:grid;grid-template-rows:auto 1fr auto;padding:16px}
+.companion-panel>.companion-tools{margin:0;padding:0 2px 5px}
+.companion-tools>.icon-button{border:1px solid var(--soft-border)}
+.companion-portrait{
+  display:grid;place-items:center;min-height:146px;
+  background:radial-gradient(ellipse at center,var(--accent-soft),transparent 70%);
+}
+.companion-portrait>.pixel-pet{width:clamp(120px,48%,160px)}
+.companion-panel>.daily-quote{margin:3px 0 0;padding:11px 2px 0}
+.main{padding-bottom:24px}
+.planner-item-details{flex:1;min-width:0}
+.planner-item .plan-topic{margin:0 0 5px;color:var(--text);overflow-wrap:anywhere}
+.planner-item-actions{flex-shrink:0}
+@media(max-width:980px) and (min-width:600px){
+  .focus-layout,.history-charts{grid-template-columns:1fr}
+  .stat-card b small{white-space:normal}
+}

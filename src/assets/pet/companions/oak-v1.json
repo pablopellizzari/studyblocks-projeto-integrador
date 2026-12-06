@@ -1,0 +1,85 @@
+{
+  "id": "oak-v1",
+  "file": "src/assets/pet/companions/oak-v1-atlas.png",
+  "sourceWidth": 1086,
+  "sourceHeight": 1448,
+  "frames": [
+    {
+      "x": 74,
+      "y": 18,
+      "width": 249,
+      "height": 423,
+      "anchorX": 197.94,
+      "count": 62765
+    },
+    {
+      "x": 416,
+      "y": 18,
+      "width": 248,
+      "height": 423,
+      "anchorX": 539.9,
+      "count": 62712
+    },
+    {
+      "x": 757,
+      "y": 20,
+      "width": 249,
+      "height": 421,
+      "anchorX": 882.25,
+      "count": 63269
+    },
+    {
+      "x": 66,
+      "y": 503,
+      "width": 256,
+      "height": 421,
+      "anchorX": 196.73,
+      "count": 64503
+    },
+    {
+      "x": 417,
+      "y": 501,
+      "width": 253,
+      "height": 423,
+      "anchorX": 543,
+      "count": 60385
+    },
+    {
+      "x": 767,
+      "y": 502,
+      "width": 251,
+      "height": 422,
+      "anchorX": 891.59,
+      "count": 64511
+    },
+    {
+      "x": 65,
+      "y": 984,
+      "width": 259,
+      "height": 426,
+      "anchorX": 195.26,
+      "count": 61608
+    },
+    {
+      "x": 412,
+      "y": 982,
+      "width": 259,
+      "height": 429,
+      "anchorX": 540.68,
+      "count": 65384
+    },
+    {
+      "x": 757,
+      "y": 984,
+      "width": 261,
+      "height": 427,
+      "anchorX": 887.55,
+      "count": 65782
+    }
+  ],
+  "sha256": "89a1444f2d3686cac4964860283e5cbc434ed4d610e4fd93789259a091e88564",
+  "width": 256,
+  "height": 320,
+  "characterHeight": 292,
+  "baseline": 310
+}

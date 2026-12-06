@@ -1,0 +1,26 @@
+.pixel-pet.pet-model-b{position:relative;aspect-ratio:4/5;isolation:isolate}
+.pixel-pet.pet-model-b .sprite-reaction{width:100%;height:100%;transform-origin:50% 96%}
+.pixel-pet.pet-model-b .pet-body{display:block;width:100%;height:auto;image-rendering:pixelated;transform-origin:50% 96%;animation:none}
+.pixel-pet.pet-model-b .model-b-effects{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pixel-pet.pet-model-b.mood-starting .sprite-reaction,.pixel-pet.pet-model-b.mood-resuming .sprite-reaction{animation:model-b-ready .65s steps(5) 1 both;animation-delay:var(--reaction-offset,0ms)}
+.pixel-pet.pet-model-b.mood-paused .pet-body{animation:model-b-sleep 6s ease-in-out infinite}
+.pixel-pet.pet-model-b.pet-interactive{-webkit-app-region:no-drag;cursor:default;touch-action:none;user-select:none;border-radius:12px}
+.pixel-pet.pet-model-b.pet-pressable{cursor:pointer}
+.pixel-pet.pet-model-b.pet-draggable{cursor:grab}
+.pixel-pet.pet-model-b.pet-dragging{cursor:grabbing}
+.pixel-pet.pet-model-b.pet-interactive:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+.pixel-pet.pet-model-b.mood-hover .sprite-reaction{animation:model-b-idea .45s ease-out 1 both}
+.pixel-pet.pet-model-b.mood-pressed .sprite-reaction{animation:model-b-scientist .3s ease-out 1 both}
+.pixel-pet.pet-model-b.mood-celebrate .sprite-reaction{animation:model-b-jump .65s steps(5) 1 both;animation-delay:var(--reaction-offset,0ms)}
+.pixel-pet.pet-model-b .sprite-celebration{animation:model-b-stars 1.2s steps(4) 1 both;animation-delay:var(--reaction-offset,0ms)}
+.pixel-pet.pet-model-b .sprite-start-flash{animation:model-b-flash .8s steps(5) 1 both;animation-delay:var(--reaction-offset,0ms)}
+.pixel-pet.pet-model-b .sprite-sleep{opacity:.65}
+.pixel-pet.pet-model-b.pet-still *{animation:none!important;transition:none!important}
+.pet-load-error{font-size:13px;color:var(--muted);position:absolute;inset:30% 0;text-align:center}
+@keyframes model-b-ready{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(1px) rotate(-1deg)}70%{transform:translateY(-2px) rotate(1deg)}}
+@keyframes model-b-sleep{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.995)}}
+@keyframes model-b-jump{0%,100%{transform:translateY(0) scaleY(1)}18%{transform:translateY(1px) scaleY(.98)}48%{transform:translateY(-6px) scaleY(1.01)}78%{transform:translateY(-1px)}}
+@keyframes model-b-stars{0%,100%{opacity:0;transform:translateY(1px)}40%{opacity:1;transform:translateY(-2px)}}
+@keyframes model-b-flash{0%{opacity:0;transform:scale(.8)}25%,60%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.05)}}
+@keyframes model-b-idea{0%,100%{transform:translateY(0)}45%{transform:translateY(-1px)}}
+@keyframes model-b-scientist{0%,100%{transform:rotate(0)}45%{transform:rotate(-.6deg)}}
